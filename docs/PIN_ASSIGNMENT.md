@@ -1,8 +1,8 @@
 # STM32G431 pin assignment
 
-**Part:** STM32G431RBT3 (LQFP64, 128 KB flash, −40 to 125 °C). The temperature
-grade is proposed rather than taken from the requirements; see
-[DECISIONS.md](DECISIONS.md).
+**Part:** STM32G431RB in LQFP64. Grade 3 (−40 to 125 °C) is preferred, but JLCPCB
+stocks only grade 6 (−40 to 85 °C), so the schematic carries the RBT6; see D1 in
+[DECISIONS.md](DECISIONS.md). The pinout is identical.
 
 **Source of truth:** [`hardware/pinout/stm32g431rbt.csv`](../hardware/pinout/stm32g431rbt.csv),
 which lists one row per pin with its net, function, alternate-function (AF)
