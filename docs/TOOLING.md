@@ -8,6 +8,8 @@
 
 ## Setting up a Linux machine
 
+`tools/setup-kicad.sh` does all of the following and is safe to re-run.
+
 ```sh
 add-apt-repository -y ppa:kicad/kicad-10.0-releases
 apt-get update && apt-get install -y --no-install-recommends kicad kicad-symbols kicad-footprints
