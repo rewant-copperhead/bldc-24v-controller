@@ -1,0 +1,65 @@
+pin,port,net,function,af,mode,notes
+1,VBAT,+3V3,VBAT,,power,Tied to +3V3 with 100 nF; no backup battery
+2,PC13,LED_STATUS,GPIO,,output,Green status LED to +3V3 via resistor (pin sinks <= 3 mA; PC13 has limited drive)
+3,PC14-OSC32_IN,NC,,,unused,No LSE; analog input (lowest power) in firmware
+4,PC15-OSC32_OUT,NC,,,unused,No LSE
+5,PF0-OSC_IN,HSE_IN,RCC_OSC_IN,,analog,8 MHz crystal; FDCAN needs an accurate clock
+6,PF1-OSC_OUT,HSE_OUT,RCC_OSC_OUT,,analog,8 MHz crystal
+7,PG10-NRST,NRST,NRST,,reset,100 nF to GND; to SWD header pin 10
+8,PC0,NTC_TEMP,ADC1_IN6,,analog,NTC next to the bridge; ADC1 or ADC2 channel 6
+9,PC1,VBUS_SENSE,ADC1_IN7,,analog,Bus divider 100k/5.62k + 2.2 nF; also COMP3_INP (INPSEL=1); ADC2_IN7 also available
+10,PC2,TP_SPARE_AN1,,,unused,Spare analog (ADC1/2_IN8) to a test pad
+11,PC3,TP_SPARE_AN2,,,unused,Spare analog (ADC1/2_IN9) to a test pad
+12,PA0,TP_SPARE_AN3,,,unused,Spare analog (ADC1/2_IN1) to a test pad
+13,PA1,ISENSE_U,ADC1_IN2,,analog,INA240 U output; also COMP1_INP (INPSEL=0); ADC2_IN2 also available
+14,PA2,UART_TX,USART2_TX,7,af,Debug UART (also used by the system bootloader: harmless)
+15,VSS,GND,VSS,,power,
+16,VDD,+3V3,VDD,,power,100 nF
+17,PA3,UART_RX,USART2_RX,7,af,Debug UART
+18,PA4,NC,,,unused,Left free: DAC1_OUT1 pin. DAC1 CH1 is used internally only (COMP3 threshold)
+19,PA5,NC,,,unused,Left free: DAC1_OUT2 pin
+20,PA6,NC,,,unused,Not used for the brake: the system bootloader drives PA6 as SPI1_MISO (AN2606 Table 116)
+21,PA7,ISENSE_V,ADC2_IN4,,analog,INA240 V output; also COMP2_INP (INPSEL=0)
+22,PC4,NC,,,unused,
+23,PC5,NC,,,unused,
+24,PB0,ISENSE_W,ADC1_IN15,,analog,INA240 W output; also COMP4_INP (INPSEL=0)
+25,PB1,TP_SPARE_AN4,,,unused,Spare analog (ADC1_IN12) to a test pad
+26,PB2,NC,,,unused,
+27,VSSA,AGND,VSSA,,power,
+28,VREF+,VDDA,VREF+,,power,Tied to VDDA (VREFBUF off): ADC is ratiometric with the INA240 supply
+29,VDDA,VDDA,VDDA,,power,+3V3 through ferrite bead; 1 uF + 100 nF
+30,PB10,DRV_ENABLE,GPIO,,output,DRV8320H ENABLE. External 100k pull-down. Not touched by the system bootloader (AN2606 Table 116)
+31,VSS,GND,VSS,,power,
+32,VDD,+3V3,VDD,,power,100 nF
+33,PB11,NC,,,unused,
+34,PB12,DRV_NFAULT,TIM1_BKIN,6,af,DRV8320H nFAULT (open drain; 10k pull-up to +3V3); active-low break; level also readable in IDR
+35,PB13,INLA,TIM1_CH1N,6,af,DRV8320H INLA
+36,PB14,INLB,TIM1_CH2N,6,af,DRV8320H INLB
+37,PB15,INLC,TIM1_CH3N,4,af,DRV8320H INLC (AF4 on this pin)
+38,PC6,HALL_A,TIM3_CH1,2,af,Hall A; 4.7k pull-up to +3V3; TIM3 Hall-sensor interface (TI1 = XOR of CH1-3)
+39,PC7,HALL_B,TIM3_CH2,2,af,Hall B
+40,PC8,HALL_C,TIM3_CH3,2,af,Hall C
+41,PC9,USB_VBUS_DET,GPIO,,input,USB VBUS through 100k/200k divider (5 V -> 3.3 V)
+42,PA8,INHA,TIM1_CH1,6,af,DRV8320H INHA
+43,PA9,INHB,TIM1_CH2,6,af,DRV8320H INHB
+44,PA10,INHC,TIM1_CH3,6,af,DRV8320H INHC
+45,PA11,USB_DM,USB_DM,,usb,USB device D-
+46,PA12,USB_DP,USB_DP,,usb,USB device D+ (internal pull-up)
+47,VSS,GND,VSS,,power,
+48,VDD,+3V3,VDD,,power,100 nF
+49,PA13,SWDIO,SYS_JTMS-SWDIO,0,debug,SWD header pin 2
+50,PA14,SWCLK,SYS_JTCK-SWCLK,0,debug,SWD header pin 4
+51,PA15,ENC_CS,GPIO,,output,Encoder chip select (software-driven); 10k pull-up so the encoder is deselected at reset
+52,PC10,ENC_SCK,SPI3_SCK,6,af,SPI encoder clock
+53,PC11,ENC_MISO,SPI3_MISO,6,af,SPI encoder data out
+54,PC12,ENC_MOSI,SPI3_MOSI,6,af,SPI encoder data in
+55,PD2,CAN_STB,GPIO,,output,CAN transceiver standby; pulled to standby by default
+56,PB3,SWO,SYS_JTDO-SWO,0,debug,SWD header pin 6 (trace)
+57,PB4,NC,,,unused,UCPD1_CC2 dead-battery pin: left unused; firmware sets PWR_CR3.UCPD_DBDIS
+58,PB5,BRAKE_PWM,TIM17_CH1,10,af,Brake chopper gate-driver input; external 100k pull-down. Not a bootloader or JTAG pin, so it stays low until firmware drives it
+59,PB6,NC,,,unused,UCPD1_CC1 dead-battery pin: left unused
+60,PB7,LED_FAULT,GPIO,,output,Red fault LED
+61,PB8-BOOT0,CAN_RX,FDCAN1_RX,9,af,Shared with BOOT0. Option bytes nSWBOOT0=0 and nBOOT0=1 must be programmed (see notes)
+62,PB9,CAN_TX,FDCAN1_TX,9,af,CAN transceiver TXD
+63,VSS,GND,VSS,,power,
+64,VDD,+3V3,VDD,,power,100 nF
