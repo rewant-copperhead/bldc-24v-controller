@@ -33,10 +33,10 @@ worst corner.
 | VDS overshoot (Hi-Z, 4 nH loop) | about 3.4 V, so 41 V peak at the 38 V overvoltage trip, against 60 V | OK |
 | CSD18540Q5B alternate | Switches about 3× faster; needs IDRIVE 75 kΩ to AGND (D3) | Strap change if fitted |
 | DRV8320H VDS trip | 18 kΩ to AGND gives 0.13 V, which trips at 48–93 A | Chosen (D2) |
-| DC-link ripple current | 6.5 A RMS at 10 A (0.65 × I_phase, worst at m ≈ 0.6); 2.07 A per can = 86 % of the 2.40 A rating at 20 kHz and 125 °C | OK for continuous duty |
-| DC-link ripple, 20 A for 2 s | 4.15 A per can = 173 % of rating | **Risk:** short overload, no Panasonic rating for it |
-| Bus ripple | 0.52 V p-p at 10 A, 1.04 V p-p at 20 A | — |
-| Regeneration | 253 µF absorbs only 53 mJ between 32 V and 38 V; the bus can rise at 79 V/ms at 20 A | Hardware overvoltage path (D9) needed |
+| DC-link ripple current | 6.5 A RMS at 10 A (0.65 × I_phase, worst at m ≈ 0.6); 1.97 A per can = 82 % of the 2.40 A rating at 20 kHz and 125 °C | OK for continuous duty |
+| DC-link ripple, 20 A for 2 s | 3.94 A per can = 164 % of rating | **Risk:** short overload, no Panasonic rating for it |
+| Bus ripple | 0.50 V p-p at 10 A, 0.99 V p-p at 20 A | — |
+| Regeneration | 264 µF absorbs only 55 mJ between 32 V and 38 V; the bus can rise at 76 V/ms at 20 A | Hardware overvoltage path (D9) needed |
 | Current-sense range | ±35.8 A worst case; 20 mA/LSB; 54 mA offset before calibration; 1.2 % gain error | OK |
 | Overcurrent trip | 32 A nominal (31.3–32.6 A worst case) via COMP + DAC3 → TIM1 BKIN2 | Chosen (D8) |
 | Overvoltage trip | 38 V nominal, 38.8 V worst case, via COMP3 + DAC1 | Chosen (D6) |
@@ -52,7 +52,7 @@ worst corner.
    steady-state upper bound is far above 175 °C. Before stall tests, add a
    firmware limit, such as an I²t limit or a lower PWM frequency at standstill.
    Verify it on the bench with a thermocouple on the hottest MOSFET.
-3. **Bulk capacitors at 20 A.** 173 % of the rated ripple for 2 s. This is
+3. **Bulk capacitors at 20 A.** 164 % of the rated ripple for 2 s. This is
    probably acceptable thermally for a 10 × 12.5 mm can, but no manufacturer
    figure supports it. Options: accept and measure the can temperature, or
    add capacitance.

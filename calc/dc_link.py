@@ -27,11 +27,12 @@ C_BULK = EEHZS1J101P["c"] * (1 - EEHZS1J101P["c_tol"])   # worst-case -20 %
 ESR_BULK = EEHZS1J101P["esr_100k_20C"] * 1.5               # x1.5 margin for 0 degC and ageing (assumption)
 ESL_BULK = 8e-9           # H, typical for a 10 mm SMD can (assumption, not a datasheet value)
 
-# Ceramic bank next to the bridge (to be fixed in the schematic): 6 x 4.7 uF 100 V X7R 1210.
-# Effective capacitance at 30 V DC bias is assumed to be 45 % of nominal (typical for 100 V X7R 1210);
-# confirm with the chosen part's DC-bias curve.
+# Ceramic bank at the bridge (hardware/gen/sheet_inverter.py): 6 x Murata GRM32EC72A106KE05L,
+# 10 uF 100 V X7S 1210, two per leg (the 100 nF parts are ignored here). Effective capacitance
+# at 30 V DC bias is assumed to be 40 % of nominal; Murata's DC-bias curve for this part has
+# not been read yet, so this stays an assumption.
 N_CER = 6
-C_CER = 4.7e-6 * 0.45
+C_CER = 10e-6 * 0.40
 ESR_CER = 5e-3            # ohm each (assumption)
 ESL_CER = 1.0e-9          # H each incl. mounting (assumption)
 
@@ -96,8 +97,8 @@ def main():
     w(f"- Bulk: {N_BULK} x Panasonic EEHZS1J101P, modelled at {C_BULK*1e6:.0f} uF each (-20 %), "
       f"ESR {ESR_BULK*1e3:.1f} mOhm each (datasheet 19 mOhm at 100 kHz/20 degC x 1.5 for cold and ageing, assumption), "
       f"ESL {ESL_BULK*1e9:.0f} nH each (assumption).")
-    w(f"- Ceramic: {N_CER} x 4.7 uF 100 V X7R 1210 next to the bridge, modelled at {C_CER*1e6:.2f} uF each "
-      f"(45 % left at 30 V DC bias, assumption to confirm with the chosen part), ESR {ESR_CER*1e3:.0f} mOhm, "
+    w(f"- Ceramic: {N_CER} x Murata GRM32EC72A106KE05L (10 uF 100 V X7S 1210) at the bridge, modelled at {C_CER*1e6:.2f} uF each "
+      f"(40 % left at 30 V DC bias, assumption: Murata's DC-bias curve not yet read), ESR {ESR_CER*1e3:.0f} mOhm, "
       f"ESL {ESL_CER*1e9:.1f} nH each (assumptions).")
     w("- The supply supplies only the average current (pessimistic for the capacitors).")
     w(f"- PWM {F/1e3:.0f} kHz centre-aligned; fundamental {F1:.0f} Hz.\n")

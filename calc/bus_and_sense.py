@@ -81,7 +81,8 @@ def main():
             comp = "n/a (ADC)"
         w(f"| {name} | {v:.1f} V | {vp:.3f} V | {code} | {spread[0]:.1f}-{spread[1]:.1f} V | {comp} |")
     w("")
-    c_bus = 253e-6
+    from dc_link import N_BULK, C_BULK, N_CER, C_CER
+    c_bus = N_BULK * C_BULK + N_CER * C_CER   # worst-case tolerance, from the DC-link model
     dvdt = 20.0 / c_bus
     w(f"Timing: with 20 A of regenerated current into the worst-case {c_bus*1e6:.0f} uF the bus rises at "
       f"{dvdt/1e3:.0f} V/ms. The filter delays the comparator by about {tau*1e6:.1f} us "
