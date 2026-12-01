@@ -24,6 +24,11 @@ ahead of the one pip installed.
 
 ## Calling the server
 
+`.mcp.json` at the repository root registers the server as the `kicad` MCP
+server for Claude Code (paths as installed by `tools/setup-kicad.sh`). Claude
+Code loads it when a session starts in this repository, after you approve the
+project server once.
+
 To use the server in an MCP client such as Claude Code or Claude Desktop,
 register `node <server>/dist/index.js` as a stdio server.
 

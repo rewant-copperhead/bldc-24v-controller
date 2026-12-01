@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kicad": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/user/tools/KiCAD-MCP-Server/dist/index.js"],
+      "env": {
+        "KICAD_PYTHON": "/usr/bin/python3",
+        "LOG_LEVEL": "error"
+      }
+    }
+  }
+}
