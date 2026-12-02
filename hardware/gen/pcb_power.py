@@ -112,7 +112,7 @@ board = rect(X0 + 0.3, Y0 + 0.3, X0 + W - 0.3, Y0 + H - 0.3)
 
 def gnd_fills():
     for layer in (pcbnew.In2_Cu, pcbnew.F_Cu, pcbnew.B_Cu):
-        zone("GND", layer, board, 0, solid=False)
+        zone("GND", layer, board, 0, solid=True)
 
 
 if MODE == "--fills":
