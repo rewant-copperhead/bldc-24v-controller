@@ -74,7 +74,7 @@ Scored with the scorecard in BENCHMARK.pdf (2026-11-30). Prepared 2026-12-02 in 
 | ERC errors / warnings (F), as delivered | 0 / 0 (M5) | 0 / 0 (measured) | 0 / 0 (measured) |
 | ERC errors / warnings (F), KiCad defaults | 0 / 0 (M6) | 0 / 0 (measured) | pending |
 | DRC errors / warnings (F) | 4 / 0, all inside the USB-C footprint (M9) | 0 / 2, both lib_footprint_mismatch (measured; same with default severities) | pending |
-| DRC rules ignored (M12) | none | 6: footprint_filters_mismatch, footprint_type_mismatch, missing_courtyard, solder_mask_bridge, track_not_centered_on_via, tuning_profile_track_geometries | none |
+| DRC rules ignored (M12) | none | solder_mask_bridge, plus the 5 a new KiCad 10 project ignores (footprint_filters_mismatch, footprint_type_mismatch, missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries) | the same 5 KiCad 10 defaults |
 | Unrouted (F) (M10) | 0 | 0 | pending |
 | Schematic-parity findings (M11) | 31 | 0 | pending |
 
@@ -111,7 +111,7 @@ Scored with the scorecard in BENCHMARK.pdf (2026-11-30). Prepared 2026-12-02 in 
 | M20 Narrowest track | 0.15 on all four | 0.127 (F.Cu, B.Cu) | pending |
 | M21 Vias; min drill/dia | 1086; 0.25 / 0.5 | 81; 0.3 / 0.45 | pending |
 | M22 Copper zones | 36 | 2 | pending |
-| M23 BOM lines; designators | 266; 266 (JLCPCB: 89; 236) | 19 lines (device-parts.csv) | 102 lines (bom.csv) |
+| M23 BOM lines; designators | 266; 266 (JLCPCB: 89; 236) | 19; 27 (device-parts.csv, incl. bare PCB line) | 102; 208 (bom.csv) |
 | M25 BOM lines with LCSC | 89 of 89 | 18 of 18 part lines | 75 fitted lines |
 | M30 Mounting holes | not published | 0 | 4 x 3.2 mm |
 
@@ -176,7 +176,7 @@ Grades: M Met (2), P Partly (1), N Not met (0), V Not verifiable (0, counted apa
 | Q53 | Four M3 holes near the corners | V: M30 not in the published measurements | N: No mounting holes (measured) | M: H101-H104 3.2 mm, 3.5 mm from corners |
 | Q54 | Power connectors on one edge, comms on the opposite | M: J1/J2/J3 top, J4-J9 bottom (report Fig. 1) | N: No power connectors | M: J101/J201/J601 top; J801-J904 bottom |
 | Q55 | Motor terminal 3 x 5.08 mm, >= 15 A | M: BENCHMARK §5.3.3 P20: Phoenix MKDS 3/3-5.08 | N: No motor output | M: J601 KF128-5.08-3P, 24 A |
-| Q56 | JLCPCB/LCSC parts where possible | M: M25: 89 of 89 LCSC | M: 27 of 27 fitted parts with LCSC (device-parts.csv) | M: 75 fitted lines with LCSC, checked against the 2026-12-01 catalogue |
+| Q56 | JLCPCB/LCSC parts where possible | M: M25: 89 of 89 LCSC | M: LCSC field on all 27 symbols; LCSC links on 18 of 18 part lines of device-parts.csv | M: 75 fitted lines with LCSC, checked against the 2026-12-01 catalogue |
 
 ## D: deliverables, row by row
 

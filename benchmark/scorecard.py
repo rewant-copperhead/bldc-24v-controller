@@ -67,7 +67,7 @@ Q = [
     ("Q53", "Four M3 holes near the corners", {"copperhead": ("V", "M30 not in the published measurements"), "HeyPCB": ("N", "No mounting holes (measured)"), "KiCad MCP": ("M", "H101-H104 3.2 mm, 3.5 mm from corners")}),
     ("Q54", "Power connectors on one edge, comms on the opposite", {"copperhead": ("M", "J1/J2/J3 top, J4-J9 bottom (report Fig. 1)"), "HeyPCB": ("N", "No power connectors"), "KiCad MCP": ("M", "J101/J201/J601 top; J801-J904 bottom")}),
     ("Q55", "Motor terminal 3 x 5.08 mm, >= 15 A", {"copperhead": ("M", f"{CH_P} P20: Phoenix MKDS 3/3-5.08"), "HeyPCB": ("N", "No motor output"), "KiCad MCP": ("M", "J601 KF128-5.08-3P, 24 A")}),
-    ("Q56", "JLCPCB/LCSC parts where possible", {"copperhead": ("M", "M25: 89 of 89 LCSC"), "HeyPCB": ("M", "27 of 27 fitted parts with LCSC (device-parts.csv)"), "KiCad MCP": ("M", "75 fitted lines with LCSC, checked against the 2026-12-01 catalogue")}),
+    ("Q56", "JLCPCB/LCSC parts where possible", {"copperhead": ("M", "M25: 89 of 89 LCSC"), "HeyPCB": ("M", "LCSC field on all 27 symbols; LCSC links on 18 of 18 part lines of device-parts.csv"), "KiCad MCP": ("M", "75 fitted lines with LCSC, checked against the 2026-12-01 catalogue")}),
 ]
 
 D = [
@@ -158,7 +158,7 @@ CHECKS = [  # stage, copperhead, HeyPCB, KiCad MCP
     ("ERC errors / warnings (F), as delivered", "0 / 0 (M5)", "0 / 0 (measured)", "0 / 0 (measured)"),
     ("ERC errors / warnings (F), KiCad defaults", "0 / 0 (M6)", "0 / 0 (measured)", "pending"),
     ("DRC errors / warnings (F)", "4 / 0, all inside the USB-C footprint (M9)", "0 / 2, both lib_footprint_mismatch (measured; same with default severities)", "pending"),
-    ("DRC rules ignored (M12)", "none", "6: footprint_filters_mismatch, footprint_type_mismatch, missing_courtyard, solder_mask_bridge, track_not_centered_on_via, tuning_profile_track_geometries", "none"),
+    ("DRC rules ignored (M12)", "none", "solder_mask_bridge, plus the 5 a new KiCad 10 project ignores (footprint_filters_mismatch, footprint_type_mismatch, missing_courtyard, track_not_centered_on_via, tuning_profile_track_geometries)", "the same 5 KiCad 10 defaults"),
     ("Unrouted (F) (M10)", "0", "0", "pending"),
     ("Schematic-parity findings (M11)", "31", "0", "pending"),
 ]
@@ -171,7 +171,7 @@ MEAS = [  # row, copperhead (§7.2), HeyPCB (measured), KiCad MCP
     ("M17 Footprints total/top/bottom", "266 / 121 / 145", "29 / 29 / 0", "pending (208 placed: 69 / 139)"),
     ("M18 SMD / THT", "233 / 3", "23 / 4", "pending"), ("M19 Tracks; length", "4448; 5.66 m", "339; 0.96 m", "pending"),
     ("M20 Narrowest track", "0.15 on all four", "0.127 (F.Cu, B.Cu)", "pending"), ("M21 Vias; min drill/dia", "1086; 0.25 / 0.5", "81; 0.3 / 0.45", "pending"),
-    ("M22 Copper zones", "36", "2", "pending"), ("M23 BOM lines; designators", "266; 266 (JLCPCB: 89; 236)", "19 lines (device-parts.csv)", "102 lines (bom.csv)"),
+    ("M22 Copper zones", "36", "2", "pending"), ("M23 BOM lines; designators", "266; 266 (JLCPCB: 89; 236)", "19; 27 (device-parts.csv, incl. bare PCB line)", "102; 208 (bom.csv)"),
     ("M25 BOM lines with LCSC", "89 of 89", "18 of 18 part lines", "75 fitted lines"), ("M30 Mounting holes", "not published", "0", "4 x 3.2 mm"),
 ]
 
