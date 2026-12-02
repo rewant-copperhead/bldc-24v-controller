@@ -3,8 +3,8 @@
 A 24V, 10A three-phase BLDC/PMSM motor controller using an STM32G431,
 a TI DRV8320H gate driver, six external 60V MOSFETs and field-oriented control.
 
-**Status:** requirements, power-stage calculations and the MCU pin assignment.
-There is no schematic or layout yet, and nothing has been built or tested.
+**Status:** complete KiCad 10 schematic (ten hierarchical sheets, ERC clean) and
+a PCB layout in progress. Nothing has been built or tested.
 The current and thermal figures are calculated targets, not measured
 capabilities.
 
@@ -18,6 +18,11 @@ capabilities.
 | `docs/PIN_ASSIGNMENT.md` | STM32G431RBT3 pin plan, internal comparator and break routing, conflicts resolved |
 | `docs/DATASHEETS.md` | Datasheet revisions read, values read from graphs, and assumptions where datasheets are silent |
 | `hardware/pinout/stm32g431rbt.csv` | The pin table (source of truth) |
+| `hardware/kicad/` | KiCad 10 project: schematic, PCB, project symbol and footprint libraries |
+| `hardware/gen/` | Scripts that generate each schematic sheet and the PCB through the KiCad MCP server and pcbnew, plus `verify.py` (netlist check) |
+| `hardware/outputs/`, `hardware/reports/` | Schematic PDF, BOM, ERC report |
+| `docs/BRINGUP.md` | Hardware bring-up and test plan |
+| `docs/TOOLING.md` | KiCad 10 and KiCAD MCP Server setup |
 | `calc/` | Calculation scripts (Python 3 and numpy) and the pin checker |
 
 ## Reproducing
