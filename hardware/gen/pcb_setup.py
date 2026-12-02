@@ -40,12 +40,13 @@ def netclass(name, clearance, width, via_d, via_drill, nets):
         nc_settings.SetNetclassPatternAssignment(n, name)
 
 
-netclass("Power", 0.2, 2.0, 0.8, 0.4, ["VIN_RAW", "VBUS", "BRAKE_SW", "MOTOR_U", "MOTOR_V", "MOTOR_W",
-                                        "SHA", "SHB", "SHC"])
-netclass("Gate", 0.15, 0.4, 0.6, 0.3, ["GHA", "GHB", "GHC", "GLA", "GLB", "GLC", "G_HA", "G_HB", "G_HC",
+# High-current copper for these nets is drawn as zones by pcb_power.py; the class only sets the width the
+# autorouter uses for the remaining small connections (e.g. into SOT-23 and QFN pins).
+netclass("Power", 0.2, 3.0, 0.8, 0.4, ["MOTOR_U", "MOTOR_V", "MOTOR_W"])
+netclass("Gate", 0.15, 0.4, 0.6, 0.3, ["SHA", "SHB", "SHC", "GHA", "GHB", "GHC", "GLA", "GLB", "GLC", "G_HA", "G_HB", "G_HC",
                                        "G_LA", "G_LB", "G_LC", "BRAKE_G", "BRAKE_OUTH", "BRAKE_OUTL",
                                        "SLA", "SLB", "SLC", "IDEAL_GATE"])
-netclass("Rail", 0.2, 0.5, 0.6, 0.3, ["+5V", "+5V_BUCK", "+3V3", "+3.3VA", "USB_VBUS", "BUCK_SW", "HALL_5V",
+netclass("Rail", 0.2, 0.5, 0.6, 0.3, ["VIN_RAW", "VBUS", "BRAKE_SW", "+5V", "+5V_BUCK", "+3V3", "+3.3VA", "USB_VBUS", "BUCK_SW", "HALL_5V",
                                        "ENC_3V3"])
 
 # Outline

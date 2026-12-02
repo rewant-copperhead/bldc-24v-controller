@@ -86,9 +86,9 @@ for ph, (hs, ls, rs, ina) in legs.items():
     put(ina, c - 5.2, 117.0, rot=90)
 put("U501", 158.0, 148.0)          # DRV8320H below the legs
 put("Q101", 133.0, 113.5, rot=0)   # ideal-diode MOSFET between XT60 and bulk
-put("U101", 140.5, 113.5)
-put("Q201", 147.8, 105.5, rot=180)   # drain tab faces the brake terminal
-put("D201", 147.8, 111.0, rot=180)   # anode (BRAKE_SW) under the drain tab
+put("U101", 139.0, 115.8)
+put("Q201", 145.8, 105.5, rot=180)   # drain tab faces the brake terminal
+put("D201", 142.5, 111.0, rot=180)   # anode (BRAKE_SW) under the drain tab
 for i, ref in enumerate(("C201", "C202", "C203")):
     put(ref, 108.5 + i * 13.8, 128.0)
 # auxiliary power, MCU, comms
@@ -99,7 +99,7 @@ put("Y401", 122.5, 150.5, rot=90)
 put("J905", 147.0, 152.0)
 put("U902", 166.0, 158.0)
 put("J902", 175.5, 152.5)
-put("U201", 140.0, 109.0)
+put("U201", 140.0, 109.0, bottom=True)
 for ref, conn in (("U801", "J801"), ("U802", "J802"), ("U901", "J901")):   # ESD arrays just inside their connectors
     l, t, r, btm = bbox(fps[conn])
     put(ref, (l + r) / 2, t - 3.5)
@@ -109,17 +109,17 @@ explicit = set()
 for k, ph in enumerate("ABC"):
     c = cols[ph]
     g_h, g_l, pd_h, pd_l = (f"R6{4 * k + i:02d}" for i in (1, 2, 3, 4))
-    for ref, y in ((g_h, 129.5), (pd_h, 132.8), (g_l, 139.0), (pd_l, 142.3)):
+    for ref, y in ((g_h, 131.2), (pd_h, 133.7), (g_l, 139.0), (pd_l, 142.3)):
         put(ref, c + 5.5, y, rot=90)
         explicit.add(ref)
-    for j, y in enumerate((124.8, 129.4, 133.8)):
+    for j, (x, y) in enumerate(((c + 4.4, 122.9), (c + 4.4, 126.5), (c + 4.4, 129.8))):
         ref = f"C6{3 * k + j + 1:02d}"
-        put(ref, c + 5.5, y, rot=90, bottom=True)
+        put(ref, x, y, rot=0, bottom=True)
         explicit.add(ref)
     put(f"NT6{k + 1}", c - 2.6, 142.4, rot=0)
     explicit.add(f"NT6{k + 1}")
 # bottom-layer switch-node strips (switch node -> shunt) are kept free of parts
-STRIPS = [(cols[p] - 2.4, 116.0, cols[p] + 2.4, 136.0) for p in "ABC"]
+STRIPS = [(cols[p] - 2.2, 116.0, cols[p] + 2.2, 136.0) for p in "ABC"]
 
 # ---------------- bottom-side passives packed next to their part
 major = {r for r in fps if r[0] in "JUQYHL" or r.startswith("RS") or r in ("D101", "D201", "C201", "C202", "C203")}
@@ -137,6 +137,7 @@ def overlaps(box, others, gap=0.25):
 
 def obstacles_bottom():
     obs = list(placed_bottom)
+    obs += [bbox(f) for f in b.GetFootprints() if f.IsFlipped() and f.GetReference() in major]
     for f in b.GetFootprints():
         if f.IsFlipped() and f.GetReference() not in [p for p in []]:
             pass
