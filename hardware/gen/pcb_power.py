@@ -115,6 +115,17 @@ def gnd_fills():
         zone("GND", layer, board, 0, solid=True)
 
 
+if MODE == "--strip-fills":
+    for z in old_zones:
+        fill = z.GetNetname() == "GND" and z.GetAssignedPriority() == 0 and z.GetLayer() != pcbnew.In1_Cu
+        if not fill:
+            b.Add(z)
+    for t in old_tracks:
+        b.Add(t)
+    b.Save(str(PCB))
+    print("removed GND fills; zones", len(list(b.Zones())))
+    sys.exit(0)
+
 if MODE == "--fills":
     for z, t in zip(old_zones, [None] * len(old_zones)):
         b.Add(z)                       # keep the power zones made before routing
