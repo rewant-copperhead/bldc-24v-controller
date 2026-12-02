@@ -36,6 +36,14 @@ def set_dnp(sch, refs):
         sys.exit(f"DNP not set for {sorted(missing)}")
 
 
+def hide_virtual_refs(sch):
+    """Power/flag symbols (#PWR, #FLG) keep their reference hidden, as in KiCad's power library."""
+    text = Path(sch).read_text()
+    new = re.sub(r'(\(property "Reference" "#[A-Z]+\d+"\n(?:\t+[^\n]*\n)*?\t+\(do_not_autoplace no\)\n)(?!\t+\(hide yes\))',
+                 lambda m: m.group(1) + re.match(r"\t+", m.group(1).splitlines()[-1]).group(0) + "(hide yes)\n", text)
+    Path(sch).write_text(new)
+
+
 def main():
     d = json.load(open(sys.argv[1]))
     b = d["batch"]
@@ -64,6 +72,7 @@ def main():
     if d.get("dnp"):
         set_dnp(sch, d["dnp"])
         print(f"DNP set: {', '.join(d['dnp'])}")
+    hide_virtual_refs(sch)
     print(call(["check_schematic_legibility", json.dumps({"schematicPath": sch})])[-3000:])
 
 
