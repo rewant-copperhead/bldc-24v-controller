@@ -1,0 +1,508 @@
+** Drc report for bldc-24v-controller.kicad_pcb **
+** Created on 2026-12-02T12:10:19 **
+** Report includes: Errors, Warnings **
+
+** Found 49 DRC violations **
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1580 mm)
+    Local override; error
+    @(154.7240 mm, 116.2080 mm): Track [+3.3VA] on F.Cu, length 7.3790 mm
+    @(149.5000 mm, 114.4000 mm): Track [MOTOR_U] on F.Cu, length 3.0000 mm
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(132.5500 mm, 138.9900 mm): Polygon of U303 on F.Silkscreen
+    @(134.0000 mm, 138.1000 mm): Reference field of U303
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(114.9950 mm, 161.4100 mm): Reference field of U802
+    @(113.5450 mm, 162.3000 mm): Polygon of U802 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(146.0100 mm, 109.3500 mm): Segment of D201 on F.Silkscreen
+    @(145.8000 mm, 109.4000 mm): Reference field of Q201
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(145.8000 mm, 109.4000 mm): Reference field of Q201
+    @(146.0100 mm, 112.6500 mm): Segment of D201 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(140.9950 mm, 161.4800 mm): Polygon of U901 on F.Silkscreen
+    @(142.4450 mm, 160.5900 mm): Reference field of U901
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(128.3350 mm, 162.3000 mm): Polygon of U801 on F.Silkscreen
+    @(129.7850 mm, 161.4100 mm): Reference field of U801
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(135.9150 mm, 109.4750 mm): Segment of J201 on F.Silkscreen
+    @(133.0000 mm, 109.6000 mm): Reference field of Q101
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(139.0000 mm, 113.4000 mm): Reference field of U101
+    @(137.5500 mm, 114.2900 mm): Polygon of U101 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(139.0000 mm, 113.4000 mm): Reference field of U101
+    @(142.5000 mm, 113.5000 mm): Reference field of D201
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.5000 mm, 113.5000 mm): Reference field of D201
+    @(143.3250 mm, 114.1375 mm): Pad 8 [INA_U_OUT] of U701 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.5000 mm, 113.5000 mm): Reference field of D201
+    @(143.9750 mm, 114.1375 mm): Pad 7 [+3.3VA] of U701 on F.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.5000 mm; actual 0.2755 mm)
+    Rule: board setup constraints; warning
+    @(153.1000 mm, 124.9250 mm): Via [VBUS] on F.Cu - B.Cu
+    @(152.4250 mm, 124.9000 mm): Via [VBUS] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.5000 mm; actual 0.2755 mm)
+    Rule: board setup constraints; warning
+    @(174.4250 mm, 124.9000 mm): Via [VBUS] on F.Cu - B.Cu
+    @(175.1000 mm, 124.9250 mm): Via [VBUS] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.5000 mm; actual 0.2755 mm)
+    Rule: board setup constraints; warning
+    @(163.4250 mm, 124.9000 mm): Via [VBUS] on F.Cu - B.Cu
+    @(164.1000 mm, 124.9250 mm): Via [VBUS] on F.Cu - B.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(107.9350 mm, 167.7450 mm): Segment of J802 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(109.1950 mm, 173.3050 mm): Segment of J802 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(109.6950 mm, 173.3050 mm): Segment of J802 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(110.4950 mm, 175.5650 mm): Segment of J802 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(119.4950 mm, 171.2050 mm): Segment of J802 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(122.0550 mm, 175.5650 mm): Segment of J802 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(137.7450 mm, 173.8050 mm): Segment of J901 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(147.1450 mm, 173.8050 mm): Segment of J901 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(156.5850 mm, 109.4750 mm): Segment of J601 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(172.0650 mm, 99.4350 mm): Segment of J601 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(107.9350 mm, 99.4350 mm): Segment of J101 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(123.6550 mm, 99.4350 mm): Segment of J101 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(123.7250 mm, 167.7450 mm): Segment of J801 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(124.9850 mm, 173.3050 mm): Segment of J801 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(125.4850 mm, 173.3050 mm): Segment of J801 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(126.2850 mm, 175.5650 mm): Segment of J801 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(133.2850 mm, 171.2050 mm): Segment of J801 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(135.8450 mm, 175.5650 mm): Segment of J801 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(125.5150 mm, 109.4750 mm): Segment of J201 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(135.9150 mm, 99.4350 mm): Segment of J201 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(158.8350 mm, 167.7450 mm): Segment of J903 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(160.0950 mm, 173.3050 mm): Segment of J903 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(160.5950 mm, 173.3050 mm): Segment of J903 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(161.3950 mm, 175.5650 mm): Segment of J903 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(164.3950 mm, 171.2050 mm): Segment of J903 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(166.9550 mm, 175.5650 mm): Segment of J903 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(149.0450 mm, 167.7450 mm): Segment of J904 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(150.3050 mm, 173.3050 mm): Segment of J904 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(150.8050 mm, 173.3050 mm): Segment of J904 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(151.6050 mm, 175.5650 mm): Segment of J904 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(154.6050 mm, 171.2050 mm): Segment of J904 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Rectangle on Edge.Cuts
+    @(157.1650 mm, 175.5650 mm): Segment of J904 on F.Silkscreen
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(139.2010 mm, 162.9450 mm): Track [USB_CC2] on B.Cu, length 0.1994 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(154.9330 mm, 148.2500 mm): Track [GHA] on F.Cu, length 0.1061 mm
+
+** Found 74 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on F.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on F.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+    @(100.3000 mm, 100.3000 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.9950 mm, 169.2050 mm): Track [ENC_CS_EXT] on B.Cu, length 0.8517 mm
+    @(113.8575 mm, 162.8600 mm): Pad 1 [ENC_CS_EXT] of U802 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.4000 mm, 146.1885 mm): Track [VBUS] on B.Cu, length 0.0005 mm
+    @(106.8500 mm, 141.3650 mm): Pad 2 [VBUS] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.6804 mm, 155.4913 mm): Pad 1 [VBUS] of R201 on B.Cu
+    @(106.9260 mm, 146.6630 mm): Track [VBUS] on B.Cu, length 0.6703 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.5000 mm, 111.0000 mm): Pad 1 [VBUS] of D201 on F.Cu
+    @(140.1375 mm, 116.7500 mm): Pad 4 [VBUS] of U101 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.9500 mm, 129.8000 mm): Pad 1 [VBUS] of C603 on B.Cu
+    @(155.5625 mm, 147.7500 mm): Track [VBUS] on F.Cu, length 0.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.5625 mm, 147.7500 mm): Track [VBUS] on F.Cu, length 0.5000 mm
+    @(159.3712 mm, 152.3190 mm): Pad 2 [VBUS] of C503 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.1950 mm, 167.7600 mm): Pad A5 [USB_CC1] of J901 on F.Cu
+    @(144.8024 mm, 165.1233 mm): Pad 1 [USB_CC1] of R901 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.3075 mm, 162.0400 mm): Track [USB_DP] on F.Cu, length 0.0005 mm
+    @(137.6750 mm, 149.7500 mm): Pad 46 [USB_DP] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.1950 mm, 168.5240 mm): Track [USB_DP] on F.Cu, length 0.7640 mm
+    @(143.5825 mm, 162.0400 mm): Track [USB_DP] on F.Cu, length 0.0005 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.3075 mm, 163.9400 mm): Track [USB_DM] on F.Cu, length 0.0005 mm
+    @(142.6950 mm, 167.7600 mm): Track [USB_DM] on F.Cu, length 2.9320 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.6950 mm, 167.7600 mm): Pad B7 [USB_DM] of J901 on F.Cu
+    @(142.6950 mm, 167.7600 mm): Track [USB_DM] on F.Cu, length 2.9320 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.2010 mm, 163.6420 mm): Track [USB_CC2] on B.Cu, length 0.3485 mm
+    @(144.1950 mm, 167.7600 mm): Pad B5 [USB_CC2] of J901 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.2500 mm, 150.4375 mm): Pad 13 [GHC] of U501 on F.Cu
+    @(177.0000 mm, 132.0250 mm): Pad 1 [GHC] of R609 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.6000 mm, 118.5000 mm): Zone [SHA] on F.Cu, priority 3
+    @(146.9000 mm, 129.9750 mm): Zone [SHA] on F.Cu, priority 3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.5515 mm, 114.9667 mm): Pad 1 [KS_U_P] of R711 on B.Cu
+    @(149.5000 mm, 118.5500 mm): Pad 2 [KS_U_P] of RS701 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.1372 mm, 115.1503 mm): Pad 1 [KS_U_N] of R712 on B.Cu
+    @(149.5000 mm, 115.4500 mm): Pad 3 [KS_U_N] of RS701 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.5515 mm, 114.9667 mm): Pad 1 [KS_V_P] of R721 on B.Cu
+    @(160.5000 mm, 118.5500 mm): Pad 2 [KS_V_P] of RS702 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.0061 mm, 113.3600 mm): Pad 1 [KS_V_N] of R722 on B.Cu
+    @(160.5000 mm, 115.4500 mm): Pad 3 [KS_V_N] of RS702 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.8625 mm, 116.7500 mm): Pad 3 [VIN_RAW] of U101 on F.Cu
+    @(140.1375 mm, 114.8500 mm): Pad 6 [VIN_RAW] of U101 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.8625 mm, 116.7500 mm): Pad 3 [VIN_RAW] of U101 on F.Cu
+    @(116.9450 mm, 113.4450 mm): Zone [VIN_RAW] on F.Cu, priority 2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.7750 mm, 115.8000 mm): Pad 2 [VIN_RAW] of C102 on B.Cu
+    @(140.1375 mm, 114.8500 mm): Pad 6 [VIN_RAW] of U101 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.9540 mm, 142.8720 mm): Track [GLA] on F.Cu, length 3.9840 mm
+    @(155.5625 mm, 149.2500 mm): Pad 7 [GLA] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(157.7500 mm, 150.4375 mm): Pad 12 [GHB] of U501 on F.Cu
+    @(166.0000 mm, 132.0250 mm): Pad 1 [GHB] of R605 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.7500 mm, 146.8250 mm): Pad 61 [CAN_RX] of U401 on F.Cu
+    @(163.5250 mm, 159.9050 mm): Pad 4 [CAN_RX] of U902 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.4750 mm, 157.3650 mm): Pad 7 [CAN_H] of U902 on F.Cu
+    @(166.0625 mm, 158.9500 mm): Pad 1 [CAN_H] of D901 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.0870 mm, 157.9540 mm): Track [CAN_STB] on F.Cu, length 1.8470 mm
+    @(132.7500 mm, 146.8250 mm): Pad 55 [CAN_STB] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(170.5515 mm, 114.9667 mm): Pad 1 [KS_W_P] of R731 on B.Cu
+    @(171.5000 mm, 118.5500 mm): Pad 2 [KS_W_P] of RS703 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.1372 mm, 115.1503 mm): Pad 1 [KS_W_N] of R732 on B.Cu
+    @(171.5000 mm, 115.4500 mm): Pad 3 [KS_W_N] of RS703 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.3817 mm, 149.7495 mm): Pad 1 [DRV_CPH] of C504 on B.Cu
+    @(155.5625 mm, 146.2500 mm): Pad 1 [DRV_CPH] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.5625 mm, 146.7500 mm): Pad 2 [DRV_VCP] of U501 on F.Cu
+    @(157.8212 mm, 152.3190 mm): Pad 1 [DRV_VCP] of C503 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.5699 mm, 150.0914 mm): Pad 1 [GHA] of TP1019 on B.Cu
+    @(154.7270 mm, 148.0440 mm): Track [GHA] on F.Cu, length 0.2913 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(154.5760 mm, 152.9360 mm): Track [DRV_NFAULT] on B.Cu, length 0.1655 mm
+    @(160.4375 mm, 149.7500 mm): Pad 17 [DRV_NFAULT] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.4375 mm, 149.7500 mm): Pad 17 [DRV_NFAULT] of U501 on F.Cu
+    @(157.1122 mm, 143.1161 mm): Pad 2 [DRV_NFAULT] of R501 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(162.0229 mm, 144.0047 mm): Pad 2 [DRV_IDRIVE] of R503 on B.Cu
+    @(161.5630 mm, 149.4260 mm): Track [DRV_IDRIVE] on F.Cu, length 0.9567 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.8549 mm, 146.6065 mm): Pad 1 [DRV_ENABLE] of R403 on B.Cu
+    @(134.7500 mm, 158.1750 mm): Pad 30 [DRV_ENABLE] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.4375 mm, 147.2500 mm): Pad 22 [DRV_ENABLE] of U501 on F.Cu
+    @(152.8549 mm, 146.6065 mm): Pad 1 [DRV_ENABLE] of R403 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.7500 mm, 145.5625 mm): Pad 25 [INHA] of U501 on F.Cu
+    @(137.6750 mm, 151.7500 mm): Pad 42 [INHA] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(162.6849 mm, 153.5209 mm): Pad 1 [INHA] of TP1017 on B.Cu
+    @(159.7500 mm, 145.5625 mm): Pad 25 [INHA] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 155.2500 mm): Pad 35 [INLA] of U401 on F.Cu
+    @(159.4890 mm, 155.2081 mm): Pad 1 [INLA] of TP1018 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 151.2500 mm): Pad 43 [INHB] of U401 on F.Cu
+    @(158.7500 mm, 145.5625 mm): Pad 27 [INHB] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 154.7500 mm): Pad 36 [INLB] of U401 on F.Cu
+    @(158.2500 mm, 145.5625 mm): Pad 28 [INLB] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 154.2500 mm): Pad 37 [INLC] of U401 on F.Cu
+    @(157.2500 mm, 145.5625 mm): Pad 30 [INLC] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.3250 mm, 149.2500 mm): Pad 2 [LED_STATUS] of U401 on F.Cu
+    @(129.5386 mm, 149.4035 mm): Pad 1 [LED_STATUS] of D401 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.5200 mm, 152.5000 mm): Pad 1 [NTC_TEMP] of C1001 on B.Cu
+    @(130.7040 mm, 158.4010 mm): Track [NTC_TEMP] on B.Cu, length 0.1100 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.5012 mm, 152.2347 mm): Pad 2 [NTC_TEMP] of R1001 on B.Cu
+    @(132.5200 mm, 152.5000 mm): Pad 1 [NTC_TEMP] of C1001 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.3250 mm, 153.7500 mm): Pad 11 [TP_SPARE_AN2] of U401 on F.Cu
+    @(141.8037 mm, 150.5220 mm): Pad 1 [TP_SPARE_AN2] of TP402 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.3250 mm, 154.2500 mm): Pad 12 [TP_SPARE_AN3] of U401 on F.Cu
+    @(141.6666 mm, 155.4992 mm): Pad 1 [TP_SPARE_AN3] of TP403 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.6849 mm, 158.0209 mm): Pad 1 [ISENSE_U] of TP1011 on B.Cu
+    @(130.2972 mm, 153.2227 mm): Pad 1 [ISENSE_U] of C713 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.9062 mm, 118.3566 mm): Pad 2 [ISENSE_U] of R713 on B.Cu
+    @(130.2972 mm, 153.2227 mm): Track [ISENSE_U] on B.Cu, length 0.0003 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.3250 mm, 155.2500 mm): Pad 14 [UART_TX] of U401 on F.Cu
+    @(127.3649 mm, 151.6165 mm): Pad 1 [UART_TX] of R908 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.2389 mm, 151.0167 mm): Pad 1 [ISENSE_V] of C723 on B.Cu
+    @(129.8440 mm, 159.2370 mm): Track [ISENSE_V] on In2.Cu, length 6.7320 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.9062 mm, 118.3566 mm): Pad 2 [ISENSE_W] of R733 on B.Cu
+    @(132.6240 mm, 150.8700 mm): Track [ISENSE_W] on B.Cu, length 0.0001 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.0205 mm, 154.7407 mm): Pad 1 [HALL_A] of C803 on B.Cu
+    @(127.5614 mm, 164.0515 mm): Pad 2 [HALL_A] of R802 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 153.7500 mm): Pad 38 [HALL_A] of U401 on F.Cu
+    @(134.0205 mm, 154.7407 mm): Pad 1 [HALL_A] of C803 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131.0951 mm, 155.3889 mm): Pad 1 [HALL_B] of C804 on B.Cu
+    @(124.6993 mm, 163.9531 mm): Pad 2 [HALL_B] of R805 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 153.2500 mm): Pad 39 [HALL_B] of U401 on F.Cu
+    @(131.0951 mm, 155.3889 mm): Pad 1 [HALL_B] of C804 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.8397 mm, 162.5614 mm): Pad 2 [HALL_C] of R808 on B.Cu
+    @(137.6750 mm, 152.7500 mm): Pad 40 [HALL_C] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.6750 mm, 152.7500 mm): Pad 40 [HALL_C] of U401 on F.Cu
+    @(128.7293 mm, 152.7335 mm): Pad 1 [HALL_C] of C805 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.1480 mm, 155.4790 mm): Track [USB_VBUS_DET] on In1.Cu, length 5.4645 mm
+    @(147.5123 mm, 164.1362 mm): Pad 2 [USB_VBUS_DET] of R904 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.5980 mm, 156.2270 mm): Track [ENC_CS] on B.Cu, length 2.9160 mm
+    @(134.7500 mm, 146.8250 mm): Pad 51 [ENC_CS] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.7714 mm, 164.0515 mm): Pad 2 [ENC_SCK] of R811 on B.Cu
+    @(134.2500 mm, 146.8250 mm): Pad 52 [ENC_SCK] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.7699 mm, 163.5531 mm): Pad 2 [ENC_MISO] of R812 on B.Cu
+    @(133.7500 mm, 146.8250 mm): Pad 53 [ENC_MISO] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.9093 mm, 163.9531 mm): Pad 2 [ENC_MOSI] of R813 on B.Cu
+    @(133.2500 mm, 146.8250 mm): Pad 54 [ENC_MOSI] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131.2500 mm, 146.8250 mm): Pad 58 [BRAKE_PWM] of U401 on F.Cu
+    @(135.7387 mm, 154.7411 mm): Pad 1 [BRAKE_PWM] of R404 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.1375 mm, 109.9500 mm): Pad 6 [BRAKE_PWM] of U201 on B.Cu
+    @(131.2500 mm, 146.8250 mm): Pad 58 [BRAKE_PWM] of U401 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
