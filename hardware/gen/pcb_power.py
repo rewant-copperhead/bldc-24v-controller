@@ -7,9 +7,12 @@ Each leg's switch node is a top-layer patch between the high-side source pins an
 tab, tied by a via row to a 4.4 mm bottom-layer strip that runs under the high-side MOSFET to a patch
 at the shunt. Zones clear other nets automatically; DRC checks the result.
 """
+import sys
 from pathlib import Path
 
 import pcbnew
+
+MODE = sys.argv[1] if len(sys.argv) > 1 else "--all"   # --no-fills (before autorouting) | --fills (after) | --all
 
 PCB = Path(__file__).resolve().parents[1] / "kicad" / "bldc-24v-controller.kicad_pcb"
 X0, Y0, W, H = 100.0, 100.0, 80.0, 75.0
@@ -105,11 +108,29 @@ def via_row(x1, x2, y, netname, pitch=1.1):
 
 
 board = rect(X0 + 0.3, Y0 + 0.3, X0 + W - 0.3, Y0 + H - 0.3)
-# ---------------- planes and fills (lowest priority)
+
+
+def gnd_fills():
+    for layer in (pcbnew.In2_Cu, pcbnew.F_Cu, pcbnew.B_Cu):
+        zone("GND", layer, board, 0, solid=False)
+
+
+if MODE == "--fills":
+    for z, t in zip(old_zones, [None] * len(old_zones)):
+        b.Add(z)                       # keep the power zones made before routing
+    for t in old_tracks:
+        b.Add(t)                       # and every track and via, including the autorouted ones
+    gnd_fills()
+    filler = pcbnew.ZONE_FILLER(b)
+    filler.Fill(b.Zones())
+    b.Save(str(PCB))
+    print("added GND fills; zones", len(list(b.Zones())))
+    sys.exit(0)
+
+# ---------------- planes (lowest priority)
 zone("GND", pcbnew.In1_Cu, board, 0)
-zone("GND", pcbnew.In2_Cu, board, 0)
-zone("GND", pcbnew.F_Cu, board, 0)
-zone("GND", pcbnew.B_Cu, board, 0)
+if MODE == "--all":
+    gnd_fills()
 zone("VBUS", pcbnew.In2_Cu, rect(101.0, 107.5, 179.0, 146.5), 1)
 
 # ---------------- input: XT60 + -> ideal-diode source
